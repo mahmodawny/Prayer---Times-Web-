@@ -1,0 +1,138 @@
+/* استايل أساسي للصفحة */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Reem Kufi", sans-serif;
+    background-color: #f3f3f3;
+}
+
+/* عنوان الهيدر */
+header {
+    text-align: center;
+    background-color: #036a36;
+    color: white;
+    height: 70px;
+    font-size: 28px;
+    line-height: 70px;
+    font-weight: bold;
+}
+
+/* تنسيق الإدخالات */
+.inputs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-group label {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #036a36;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 220px;
+    padding: 10px;
+    border: 2px solid #036a36;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* تأثير عند التركيز على الإدخال */
+.input-group input:focus {
+    border-color: #024d27;
+    outline: none;
+    box-shadow: 0 0 8px rgba(3, 106, 54, 0.4);
+}
+
+/* زر البحث */
+.btn {
+    background-color: #036a36;
+    color: white;
+    font-size: 18px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    display: block;
+    margin: 20px auto 0;
+    width: 160px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* تأثير عند تمرير الفأرة */
+.btn:hover {
+    background-color: #024d27;
+    transform: scale(1.05);
+}
+
+/* منطقة عرض أوقات الصلاة */
+.work-area {
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    width: 80%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* أسماء وأوقات الصلاة */
+.prayers {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.prayers-names, .prayers-times {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+}
+
+.prayers-names div, .prayers-times div {
+    padding: 10px;
+    font-size: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.prayers-names div {
+    font-weight: bold;
+    color: #036a36;
+}
+
+.prayers-times div {
+    font-weight: bold;
+    color: #333;
+}
+
+/* تحسين استجابة التصميم للشاشات الصغيرة */
+@media (max-width: 600px) {
+    .inputs {
+        flex-direction: column;
+        align-items: center;
+    }
+    .work-area {
+        width: 90%;
+    }
+    .prayers {
+        flex-direction: column;
+        align-items: center;
+    }
+    .prayers-names, .prayers-times {
+        width: 100%;
+    }
+}
